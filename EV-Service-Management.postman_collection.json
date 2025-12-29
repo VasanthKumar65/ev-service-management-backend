@@ -1,0 +1,760 @@
+{
+	"info": {
+		"_postman_id": "70dad300-02d6-4b32-a4b3-a3566e87110f",
+		"name": "EV Service Management System",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50809765",
+		"_collection_link": "https://vasanth-kumar-reddy-p-8536136.postman.co/workspace/Vasanth-Kumar-Reddy's-Workspace~13c1e39c-31e8-477d-8f53-eb38951e1926/collection/50809765-70dad300-02d6-4b32-a4b3-a3566e87110f?action=share&source=collection_link&creator=50809765"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "REGISTER USER",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Rahul\",\r\n  \"email\": \"rahul@gmail.com\",\r\n  \"password\": \"123456\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/auth/register",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"auth",
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "LOGIN USER",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"rahul@gmail.com\",\r\n  \"password\": \"123456\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/auth/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Customer",
+			"item": [
+				{
+					"name": "FIND SPECIFIC VEHICLE",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8800/api/vehicles/694a1d9fe8d3dcbd2df76410",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"vehicles",
+								"694a1d9fe8d3dcbd2df76410"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ADD VEHICLE",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"vehicleNumber\": \"TS09EV1234\",\r\n  \"modelName\": \"E-Mobi X1\",\r\n  \"batteryType\": \"Lithium-Ion\",\r\n  \"purchaseDate\": \"2024-01-01\",\r\n  \"warrantyValidTill\": \"2026-01-01\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/vehicles",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"vehicles"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET ALL ACTIVE VEHICLES OF A USER",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"vehicleNumber\": \"TS09EV1234\",\r\n  \"modelName\": \"E-Mobi X1\",\r\n  \"batteryType\": \"Lithium-Ion\",\r\n  \"purchaseDate\": \"2024-01-01\",\r\n  \"warrantyValidTill\": \"2026-01-01\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/vehicles",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"vehicles"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "UPDATE VEHICLE",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"modelName\": \"E-Mobi Alpha X\",\r\n  \"batteryType\": \"Lithium-Ion Lite\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/vehicles/694a4533f3312fe89bd02747",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"vehicles",
+								"694a4533f3312fe89bd02747"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "DELETE VEHICLE",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8800/api/vehicles/694a1d9fe8d3dcbd2df76410",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"vehicles",
+								"694a1d9fe8d3dcbd2df76410"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CUSTOMER SERVICE REQUEST UPDATE",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"serviceTypes\": [\"battery\", \"general\"],\r\n  \"problemDescription\": \"Battery drain + generall maintenance\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/service/694e2d9cb98cb7f8199b94f9",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"service",
+								"694e2d9cb98cb7f8199b94f9"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CREATE SERVICE REQUEST",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"vehicle\": \"6952769f921bffc51e715cf8\",\r\n  \"serviceTypes\": [\"battery\", \"software\"],\r\n  \"problemDescription\": \"Battery drain and software issue\",\r\n  \"preferredServiceDate\": \"2025-01-20\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/service",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"service"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET MY SERVICES",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"vehicle\": \"6952769f921bffc51e715cf8\",\r\n  \"serviceTypes\": [\"battery\", \"software\"],\r\n  \"problemDescription\": \"Battery drain and software issue\",\r\n  \"preferredServiceDate\": \"2025-01-20\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/service/my",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"service",
+								"my"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CUSTOMER SERVICE REQUEST CANCEL",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"reason\": \"Issue resolved on my own\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/service/694e2d9cb98cb7f8199b94f9/cancel",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"service",
+								"694e2d9cb98cb7f8199b94f9",
+								"cancel"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Admin",
+			"item": [
+				{
+					"name": "RESTORE A DELETED USER",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"password\": \"WhiteBeard@PIRATE\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/user/694a762162a223bbac2af671/restore",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"user",
+								"694a762162a223bbac2af671",
+								"restore"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "RESTORE VEHICLE",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8800/api/vehicles/694a1d9fe8d3dcbd2df76410/restore",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"vehicles",
+								"694a1d9fe8d3dcbd2df76410",
+								"restore"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ASSIGN TECHNICIAN",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"technicianId\": \"694e89a17e690e4fc1e3eae1\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/admin/services/69527735921bffc51e715cfc/assign",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"admin",
+								"services",
+								"69527735921bffc51e715cfc",
+								"assign"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET ALL SERVICE REQUESTS",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"vehicle\": \"6952769f921bffc51e715cf8\",\r\n  \"serviceTypes\": [\"battery\", \"software\"],\r\n  \"problemDescription\": \"Battery drain and software issue\",\r\n  \"preferredServiceDate\": \"2025-01-20\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/service",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"service"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET ALL ACTIVE USERS",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8800/api/admin/users/active",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"admin",
+								"users",
+								"active"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET ALL ACTIVE VEHICLES",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8800/api/admin/vehicles/active",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"admin",
+								"vehicles",
+								"active"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET ALL USERS",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8800/api/admin/users",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"admin",
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET ALL VEHICLES",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8800/api/admin/vehicles",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"admin",
+								"vehicles"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "PROMOTE TO TECHNICIAN",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"specializations\": [\"battery\", \"software\"]\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/admin/users/694e89a17e690e4fc1e3eae1/promote",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"admin",
+								"users",
+								"694e89a17e690e4fc1e3eae1",
+								"promote"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Technician",
+			"item": [
+				{
+					"name": "START SERVICE",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"status\": \"in_progress\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/service/69527735921bffc51e715cfc/status",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"service",
+								"69527735921bffc51e715cfc",
+								"status"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "COMPLETE SERVICE",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"status\": \"completed\",\r\n  \"finalCost\": 4500\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/service/69527735921bffc51e715cfc/status",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"service",
+								"69527735921bffc51e715cfc",
+								"status"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET ASSIGNED SERVICES",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"vehicle\": \"6952769f921bffc51e715cf8\",\r\n  \"serviceTypes\": [\"battery\", \"software\"],\r\n  \"problemDescription\": \"Battery drain and software issue\",\r\n  \"preferredServiceDate\": \"2025-01-20\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/service/assigned",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"service",
+								"assigned"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "User",
+			"item": [
+				{
+					"name": "UPDATE USER",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"piratekingedward@gmail.com\",\r\n    \"password\": \"WhiteBeard@PIRATE\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/user/694a762162a223bbac2af671",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"user",
+								"694a762162a223bbac2af671"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "FIND SPECIFIC USER",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"password\": \"WhiteBeard@PIRATE\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/user/694a762162a223bbac2af671",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"user",
+								"694a762162a223bbac2af671"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "DELETE USER",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"password\": \"WhiteBeard@PIRATE\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8800/api/user/694a762162a223bbac2af671",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8800",
+							"path": [
+								"api",
+								"user",
+								"694a762162a223bbac2af671"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
